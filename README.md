@@ -1,56 +1,56 @@
+# Task 2: Advanced Excel Financial Modeling & Pivot Dashboard
 
-# Arrowstack Internship – Task 1
-## Multi-Table SQL Queries & Cohort Retention Analysis
+## Project Overview
+This project analyzes sales data using Microsoft Excel and presents key business insights through an interactive Sales Performance Dashboard.
 
-### Project Overview
-This project analyzes e-commerce sales data using SQL. It focuses on customer revenue, monthly sales, product categories, payment methods, and customer retention.
+## Tools Used
+- Microsoft Excel
+- PivotTables
+- PivotCharts
+- Slicers
+- Excel Formulas
 
-### Tools Used
-- MySQL
-- phpMyAdmin
-- XAMPP
-- Visual Studio Code
+## Dataset
+The dataset contains 16 sales records from January to April 2025.
 
-### Database
-Database Name: `arrowstack_sql`
+Columns include:
+- Order ID
+- Order Date
+- Customer
+- Region
+- Product
+- Quantity
+- Unit Price
+- Revenue
 
-### Tables
-1. customers
-2. products
-3. orders
-4. order_items
-5. payments
+## Key Performance Indicators (KPIs)
 
-### Analysis Performed
-- Customer-wise revenue analysis
-- Monthly revenue analysis
-- Cohort retention analysis
-- Product category-wise revenue analysis
-- Payment method analysis
-- Overall business KPI analysis
-
-### Key Results
-
-| Metric | Result |
+| KPI | Result |
 |---|---:|
+| Total Revenue | ₹3,64,500 |
 | Total Orders | 16 |
 | Total Customers | 10 |
-| Total Revenue | ₹2,78,000 |
-| Average Order Value | ₹17,375 |
+| Average Order Value | ₹22,781.25 |
 
-### Key Insights
-- May 2025 recorded the highest monthly revenue.
-- Electronics contributed the highest revenue.
-- UPI was the most commonly used payment method.
-- Cohort analysis was used to examine repeat customer activity.
+## Analysis Performed
+1. Region-wise Revenue Analysis
+2. Product-wise Revenue Analysis
+3. Monthly Revenue Trend
+4. Interactive Region and Product Filters
 
-### Dataset Note
-This project uses simulated e-commerce data created for learning and analysis purposes. The results do not represent a real business.
+## Data Validation
+- Verified all 16 sales records.
+- Checked revenue calculations using Quantity × Unit Price.
+- Checked for duplicate Order IDs.
+- Verified dashboard KPI values.
 
-### Limitations
-- The dataset contains only 10 customers and 16 orders.
-- The small sample size limits the reliability of long-term retention conclusions.
-- The analysis covers January to May 2025 only.
+## Deliverables
+- Arrowstack_Task_2.xlsx
+- Dashboard screenshot
+- Sales data screenshot
+- Region-wise PivotTable screenshot
+- Product-wise PivotTable screenshot
+- Monthly PivotTable screenshot
 
-### Project Status
-SQL queries and KPI validation completed.
+## Conclusion
+Created an interactive Excel dashboard to analyze sales performance across regions, products and months. The dashboard helps users understand revenue trends and compare business performance.
